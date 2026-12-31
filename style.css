@@ -113,7 +113,7 @@ body {
   text-align: center;
   padding: 2.2rem 1.8rem;
   width: 100%;
-  max-width: 480px;
+  max-width: 540px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -139,6 +139,7 @@ body {
 
 .cover-names {
   font-family: 'Great Vibes', cursive;
+  font-weight: 400;
   font-size: clamp(2.3rem, 7.5vw, 3.5rem);
   color: #FFFFFF;
   line-height: 1.18;
@@ -1275,6 +1276,72 @@ body {
   font-weight: 600;
 }
 
+/* ── PARENTS & FAMILY ── */
+#family {
+  padding: 6.5rem 1.5rem;
+  background: linear-gradient(180deg, var(--cream) 0%, var(--cream2) 100%);
+  text-align: center;
+}
+
+.family-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 3rem auto 0;
+}
+
+.family-card {
+  flex: 1 1 300px;
+  padding: 2.8rem 1.5rem 2.4rem;
+  background: var(--white);
+  border: 1px solid var(--gold-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.family-card .person-role { text-transform: uppercase; }
+
+.family-parents {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--dark);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.family-house {
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.family-children {
+  list-style: none;
+  margin: 1.4rem 0;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
+  font-size: 1.22rem;
+  color: var(--dark);
+  line-height: 1.75;
+}
+
+.family-home {
+  font-size: 1.02rem;
+  color: var(--muted);
+}
+
+.family-insha {
+  margin-top: 0.6rem;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--gold-rich);
+}
+
 /* Hosted by card */
 .hosted-by {
   text-align: center;
@@ -1787,6 +1854,7 @@ body {
 .footer-logo {
   font-family: 'Great Vibes', cursive;
   font-size: 2.7rem;
+  line-height: 1.3;
   color: var(--dark);
   margin-bottom: 0.4rem;
 }
@@ -1919,5 +1987,7 @@ body {
   .hero-wish-lead    { letter-spacing: 0.18em; }
   .hero-couple-name  { font-size: 2.2rem; }
   .insha             { letter-spacing: 0.22em; }
-  .footer-logo       { font-size: 2.3rem; }
+  .footer-logo       { font-size: 2.05rem; }
+  .family-card       { padding-left: 0.8rem; padding-right: 0.8rem; }
+  .family-children   { font-size: 1.1rem; }
 }

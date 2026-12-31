@@ -1,6 +1,6 @@
 # nazneen-jaseem
 
-Nikkah & Reception invitation for Nazneen Abdul Nassir & Jaseem Ameen Ahamed, Sunday 17 January 2027, 7:00 PM GST, Mashaer Resort, Ajban, Abu Dhabi.
+Nikkah & Reception invitation for Nazneen Nassir & Jaseem Ameen Ahamed, Sunday 17 January 2027, 7:00 PM GST, Mashaer Resort, Ajban, Abu Dhabi.
 
 Static site (HTML, CSS, JavaScript). No build step: import the repository into Vercel with the "Other" preset.
 
