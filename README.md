@@ -4,6 +4,6 @@ Nikkah & Reception invitation for Nazneen Abdul Nassir & Jaseem Ameen Ahamed, Su
 
 Static site (HTML, CSS, JavaScript). No build step: import the repository into Vercel with the "Other" preset.
 
-If the deployment domain is not https://nazneen-jaseem.vercel.app/, replace that address in index.html (canonical, Open Graph and Twitter tags).
+If the deployment domain is not https://nazneen-jaseem-1.vercel.app/, replace that address in index.html (canonical, Open Graph and Twitter tags).
 
 Pending: Hijri date (commented out in index.html until the UAE announcement).

@@ -13,9 +13,6 @@
   var skipTimer = null;
   var dismissed = false;
 
-  /* Keep the hero names hidden until the door has opened */
-  document.body.classList.add('names-waiting');
-
   /* ── Background music ── */
   var bgAudio = new Audio('hulm-al-takhruj.mp3');
   bgAudio.loop   = true;
@@ -58,10 +55,6 @@
     setTimeout(function () {
       overlay.style.transition = 'opacity 0.7s ease';
       overlay.style.opacity = '0';
-
-      // Names rise in slowly, one after another (timings in style.css)
-      hero.classList.add('names-in');
-      document.body.classList.remove('names-waiting');
 
       // 4) After overlay gone, clean up DOM
       setTimeout(function () {
