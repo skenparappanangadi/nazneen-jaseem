@@ -138,8 +138,9 @@ body {
 }
 
 .cover-names {
-  font-family: 'Great Vibes', cursive;
-  font-weight: 400;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 500;
   font-size: clamp(2.3rem, 7.5vw, 3.5rem);
   color: #FFFFFF;
   line-height: 1.18;
@@ -429,7 +430,9 @@ body {
 }
 
 .hero-couple-name {
-  font-family: 'Great Vibes', cursive;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 500;
   font-size: clamp(2.5rem, 7.5vw, 3.5rem);
   color: #FFFFFF;
   line-height: 1.18;
@@ -1255,7 +1258,9 @@ body {
 }
 
 .person-name {
-  font-family: 'Great Vibes', cursive;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 500;
   font-size: clamp(2.4rem, 5.2vw, 3.3rem);
   color: var(--dark);
   line-height: 1.2;
@@ -1852,8 +1857,10 @@ body {
 }
 
 .footer-logo {
-  font-family: 'Great Vibes', cursive;
-  font-size: 2.7rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 2.4rem;
   line-height: 1.3;
   color: var(--dark);
   margin-bottom: 0.4rem;
@@ -1985,9 +1992,10 @@ body {
   .cover-content     { padding-left: 1rem; padding-right: 1rem; }
   .cover-label       { letter-spacing: 0.16em; }
   .hero-wish-lead    { letter-spacing: 0.18em; }
-  .hero-couple-name  { font-size: 2.2rem; }
+  .cover-names,
+  .hero-couple-name  { font-size: 2rem; }
   .insha             { letter-spacing: 0.22em; }
-  .footer-logo       { font-size: 2.05rem; }
+  .footer-logo       { font-size: 1.85rem; }
   .family-card       { padding-left: 0.8rem; padding-right: 0.8rem; }
   .family-children   { font-size: 1.1rem; }
 }
